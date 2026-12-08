@@ -1,0 +1,16 @@
+{
+  "etag": "W/\"4eFY_VOuquIdxEzMxIYRDSGutiVNFPhpFIULkbF15No\"",
+  "rows": [
+    {
+      "name": "anthropic-plugin-directory",
+      "display_name": "Anthropic Directory",
+      "scope": "default",
+      "source": {
+        "source": "claudeai"
+      },
+      "id": "marketplace_01VNB7JgJyYTuJiDfXSABKm3",
+      "updated_at": "2026-11-16T15:28:19.942453Z"
+    }
+  ],
+  "parserVersion": 1002
+}

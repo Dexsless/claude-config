@@ -1,0 +1,19 @@
+{
+  "files": {
+    ".claude-plugin\\marketplace.json": "ec26bd978f5e60dcdc3bd30c72b71a28d87e793acde02684932d113e16fffa42",
+    ".gitignore": "6252093f8103b25bf77e3171bfc9952ba9c964480ae8f326dc9c4bb12e6aea28",
+    "assets\\telegram-architecture.png": "53f5ba32bdd4eab82dfb934d6faab557b9d05c75b27eb563bc91c5d916e56aaa",
+    "LICENSE": "b816097a5bae08838c57ba263fb930e5f9ca8f3cdf81fc6d54df8b5d06c35349",
+    "README.md": "3515d8aee8dfe5a72b77f57bd6eed8bee31366f71ca3b9703bf844f2be2bcad7",
+    "references\\json-schema.md": "31b11fec4414199d42a948fa13844dd3fe2e882db4d0302e0a67414e629b0757",
+    "references\\setup.md": "c5d82e91cc27d71ff98bb5290cd6362327450030b9e98e28b19f0f1370637ec2",
+    "scripts\\sanitizer.py": "f45313ab2b29ba2616edd1c9875c5bbd3674500bb6202f9e08c2ccbc91cdb7db",
+    "scripts\\tg_fetch_channels.py": "363fd8b8e76b26be2efacea12ec90dab64750bf1073031c7391e4e0e30a46601",
+    "scripts\\tg_fetch_voice.py": "08bdf9fd2c6e76e6a5999b20e20e53807ac17c92c364efeaa272c8535141b409",
+    "scripts\\tg_read.py": "3ad6f8c46250684e83a0efb28223d642218aeadb6457593690d1d9bb4ef8fba2",
+    "scripts\\tg_setup.py": "dc1bb20f7d36c15456ada2dfe4bf78bf9ab95d7ac8da700ca413a2d96f03609f",
+    "SKILL.md": "8ebab55953b672530116ac1f10c2d7e68e9b71f75c9c4c00a5f7dc994c5d860f"
+  },
+  "pluginId": "telegram@awrshift-telegram",
+  "createdAt": "2026-09-19T03:01:38.336Z"
+}

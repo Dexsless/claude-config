@@ -1,0 +1,4 @@
+source: https://github.com/jakubkrehel/make-interfaces-feel-better
+path: skills/make-interfaces-feel-better
+commit: 1a2aa9695487dc6d2a59af28e34db9b1490ab181
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)

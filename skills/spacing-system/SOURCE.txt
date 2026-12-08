@@ -1,0 +1,4 @@
+source: https://github.com/Owl-Listener/designer-skills
+path: ui-design/skills/spacing-system
+commit: 9a6930cf84a822eb458624bd11c61aac5bbdf224
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)

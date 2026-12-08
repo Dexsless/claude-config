@@ -1,0 +1,5 @@
+source: https://github.com/pbakaus/impeccable
+path: .claude/skills/impeccable
+commit: b49177d32788f2dc585c42831d845dacf1ebed2c
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)
+previous: ~/.claude/skills-backup/impeccable-4.9.2

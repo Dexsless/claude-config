@@ -1,0 +1,5 @@
+source: https://github.com/0xdesign/design-plugin
+path: design-and-refine/skills/design-lab
+commit: 913a7ab2ac7e0f48eab77c93f2f5376150864b02
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)
+note: plugin templates copied to ./templates (SKILL.md refers to design-and-refine/templates/...)

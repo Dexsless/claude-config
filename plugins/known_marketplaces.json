@@ -1,0 +1,90 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/anthropics/claude-plugins-official.git"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-12-08T13:55:27.057Z"
+  },
+  "awrshift-telegram": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/awrshift/skill-telegram.git"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\awrshift-telegram",
+    "lastUpdated": "2026-09-19T03:00:54.569Z"
+  },
+  "anthropic-agent-skills": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/skills"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\anthropic-agent-skills",
+    "lastUpdated": "2026-12-08T13:55:17.911Z"
+  },
+  "academic-research-skills": {
+    "source": {
+      "source": "github",
+      "repo": "Imbad0202/academic-research-skills"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\academic-research-skills",
+    "lastUpdated": "2026-10-05T22:18:30.315Z"
+  },
+  "android-reverse-engineering-skill": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill.git"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\android-reverse-engineering-skill",
+    "lastUpdated": "2026-10-23T17:28:00.651Z"
+  },
+  "gsap-skills": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/greensock/gsap-skills.git"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\gsap-skills",
+    "lastUpdated": "2026-10-26T23:34:25.146Z"
+  },
+  "ui-ux-pro-max-skill": {
+    "source": {
+      "source": "github",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\ui-ux-pro-max-skill",
+    "lastUpdated": "2026-10-27T17:57:17.171Z"
+  },
+  "logo-design-skill": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/kaankiziltug/logo-design-skill.git"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\logo-design-skill",
+    "lastUpdated": "2026-10-29T12:12:53.345Z"
+  },
+  "claude-design-skillstack": {
+    "source": {
+      "source": "github",
+      "repo": "freshtechbro/claudedesignskills"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\claude-design-skillstack",
+    "lastUpdated": "2026-11-06T08:01:30.216Z"
+  },
+  "ponytail": {
+    "source": {
+      "source": "github",
+      "repo": "DietrichGebert/ponytail"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\ponytail",
+    "lastUpdated": "2026-11-23T20:21:43.385Z"
+  },
+  "nateherk": {
+    "source": {
+      "source": "github",
+      "repo": "nateherkai/scroll-craft"
+    },
+    "installLocation": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\nateherk",
+    "lastUpdated": "2026-11-23T20:23:14.910Z"
+  }
+}

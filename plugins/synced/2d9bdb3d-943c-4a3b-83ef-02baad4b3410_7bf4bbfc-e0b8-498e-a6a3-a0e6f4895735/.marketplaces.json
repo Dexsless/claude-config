@@ -1,0 +1,26 @@
+{
+  "etag": "W/\"8Iap9ze6ItYNDlfmE2WG8QnSQ5Qk34I-f5cBXsC5tA0\"",
+  "rows": [
+    {
+      "name": "anthropic-plugin-directory",
+      "display_name": "Anthropic Directory",
+      "scope": "default",
+      "source": {
+        "source": "claudeai"
+      },
+      "id": "marketplace_01VNB7JgJyYTuJiDfXSABKm3",
+      "updated_at": "2026-12-04T12:41:55.774122Z"
+    },
+    {
+      "name": "claude-science",
+      "display_name": "Claude Science",
+      "scope": "default",
+      "source": {
+        "source": "claudeai"
+      },
+      "id": "marketplace_01U5fMHfEwFX7874mh8gB1ko",
+      "updated_at": "2026-11-06T17:29:00.246367Z"
+    }
+  ],
+  "parserVersion": 1002
+}

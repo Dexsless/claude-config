@@ -1,0 +1,4 @@
+source: https://github.com/better-auth/better-icons
+path: skills
+commit: 033316ecb8f4982235af4111a2257e80231f5ab1
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)

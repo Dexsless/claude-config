@@ -1,0 +1,371 @@
+{
+  "version": 2,
+  "plugins": {
+    "telegram@awrshift-telegram": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\awrshift-telegram\\telegram\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-09-19T03:01:38.159Z",
+        "lastUpdated": "2026-09-19T03:01:38.159Z",
+        "gitCommitSha": "f1eda1b9d8adf5d428e13fc27e5ed6c7e756552a"
+      }
+    ],
+    "document-skills@anthropic-agent-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-agent-skills\\document-skills\\c82f95bc9d46",
+        "version": "c82f95bc9d46",
+        "installedAt": "2026-10-05T22:18:14.622Z",
+        "lastUpdated": "2026-12-05T00:55:00.706Z",
+        "gitCommitSha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+      }
+    ],
+    "academic-research-skills@academic-research-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\academic-research-skills\\academic-research-skills\\3.23.0",
+        "version": "3.23.0",
+        "installedAt": "2026-10-05T22:18:40.577Z",
+        "lastUpdated": "2026-10-05T22:18:40.577Z",
+        "gitCommitSha": "6ab4b03bf70a118a1b3ee7f3263ed9f19031061b"
+      }
+    ],
+    "modern-web-guidance@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\modern-web-guidance\\1.0.3",
+        "version": "1.0.3",
+        "installedAt": "2026-10-16T04:03:37.431Z",
+        "lastUpdated": "2026-12-02T11:03:01.445Z",
+        "gitCommitSha": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6"
+      }
+    ],
+    "android-reverse-engineering@android-reverse-engineering-skill": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\android-reverse-engineering-skill\\android-reverse-engineering\\1.5.0",
+        "version": "1.5.0",
+        "installedAt": "2026-10-23T17:28:05.086Z",
+        "lastUpdated": "2026-10-23T17:28:05.086Z",
+        "gitCommitSha": "0c7cf89830993df7dfc178498f69952262808bea"
+      }
+    ],
+    "gsap-skills@gsap-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\gsap-skills\\gsap-skills\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-10-26T23:34:28.466Z",
+        "lastUpdated": "2026-10-26T23:34:28.466Z",
+        "gitCommitSha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+      }
+    ],
+    "remotion@anthropic-plugin-directory": [
+      {
+        "scope": "project",
+        "projectPath": "C:\\Users\\Administrator\\Desktop\\Dev\\afterhours-project",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\remotion\\4.0.528-b54a19c1e244",
+        "version": "4.0.528-b54a19c1e244",
+        "installedAt": "2026-10-26T23:46:00.546Z",
+        "lastUpdated": "2026-10-26T23:46:00.546Z",
+        "gitCommitSha": "b54a19c1e2448a45e205cdb434576e796114c33d",
+        "directoryRepositoryKey": "github.com/remotion-dev/claude-code-plugin#"
+      },
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\remotion\\4.0.528-b54a19c1e244",
+        "version": "4.0.528-b54a19c1e244",
+        "installedAt": "2026-10-29T12:50:32.181Z",
+        "lastUpdated": "2026-10-29T12:50:32.181Z",
+        "gitCommitSha": "b54a19c1e2448a45e205cdb434576e796114c33d",
+        "directoryRepositoryKey": "github.com/remotion-dev/claude-code-plugin#"
+      }
+    ],
+    "ui-ux-pro-max@ui-ux-pro-max-skill": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\ui-ux-pro-max-skill\\ui-ux-pro-max\\2.15.0",
+        "version": "2.15.0",
+        "installedAt": "2026-10-27T17:57:19.165Z",
+        "lastUpdated": "2026-10-27T17:57:19.165Z",
+        "gitCommitSha": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03"
+      }
+    ],
+    "logo-design@logo-design-skill": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\logo-design-skill\\logo-design\\1.4.5",
+        "version": "1.4.5",
+        "installedAt": "2026-10-29T12:13:14.819Z",
+        "lastUpdated": "2026-10-29T12:13:14.819Z",
+        "gitCommitSha": "734090317a2155c5bf1ae8bd4cc85c6848a0128f"
+      }
+    ],
+    "core-3d-animation@claude-design-skillstack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-design-skillstack\\core-3d-animation\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-06T08:01:39.301Z",
+        "lastUpdated": "2026-11-06T08:01:39.301Z",
+        "gitCommitSha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      }
+    ],
+    "extended-3d-scroll@claude-design-skillstack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-design-skillstack\\extended-3d-scroll\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-06T08:01:41.417Z",
+        "lastUpdated": "2026-11-06T08:01:41.417Z",
+        "gitCommitSha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      }
+    ],
+    "animation-components@claude-design-skillstack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-design-skillstack\\animation-components\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-06T08:01:43.422Z",
+        "lastUpdated": "2026-11-06T08:01:43.422Z",
+        "gitCommitSha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      }
+    ],
+    "authoring-motion@claude-design-skillstack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-design-skillstack\\authoring-motion\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-06T08:01:45.417Z",
+        "lastUpdated": "2026-11-06T08:01:45.417Z",
+        "gitCommitSha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      }
+    ],
+    "meta-skills@claude-design-skillstack": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-design-skillstack\\meta-skills\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-06T08:01:47.373Z",
+        "lastUpdated": "2026-11-06T08:01:47.373Z",
+        "gitCommitSha": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd"
+      }
+    ],
+    "frontend-design@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\frontend-design\\1.1.1-c089d18a459b",
+        "version": "1.1.1-c089d18a459b",
+        "installedAt": "2026-11-16T16:22:37.166Z",
+        "lastUpdated": "2026-12-08T13:55:44.054Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/frontend-design"
+      }
+    ],
+    "superpowers@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\superpowers\\7.0.2-22f0b463e7a5",
+        "version": "7.0.2-22f0b463e7a5",
+        "installedAt": "2026-11-16T16:22:42.204Z",
+        "lastUpdated": "2026-11-16T16:22:42.204Z",
+        "gitCommitSha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "directoryRepositoryKey": "github.com/obra/superpowers#"
+      }
+    ],
+    "code-review@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\code-review\\1.0.1-c089d18a459b",
+        "version": "1.0.1-c089d18a459b",
+        "installedAt": "2026-11-16T16:22:48.669Z",
+        "lastUpdated": "2026-12-08T13:55:43.813Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/code-review"
+      }
+    ],
+    "context7@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\context7\\c089d18a459b-abb48b51",
+        "version": "c089d18a459b-abb48b51",
+        "installedAt": "2026-11-16T16:22:55.094Z",
+        "lastUpdated": "2026-12-08T13:55:43.829Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/context7"
+      }
+    ],
+    "huggingface-skills@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\huggingface-skills\\1.0.41-6d0f08581306",
+        "version": "1.0.41-6d0f08581306",
+        "installedAt": "2026-11-16T16:22:56.356Z",
+        "lastUpdated": "2026-12-02T11:03:03.559Z",
+        "gitCommitSha": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+        "directoryRepositoryKey": "github.com/huggingface/skills#"
+      }
+    ],
+    "skill-creator@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\skill-creator\\c089d18a459b-12a7c5cc",
+        "version": "c089d18a459b-12a7c5cc",
+        "installedAt": "2026-11-16T16:23:01.300Z",
+        "lastUpdated": "2026-12-08T13:55:44.325Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/skill-creator"
+      }
+    ],
+    "code-simplifier@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\code-simplifier\\1.0.0-c089d18a459b",
+        "version": "1.0.0-c089d18a459b",
+        "installedAt": "2026-11-16T16:23:07.550Z",
+        "lastUpdated": "2026-12-08T13:55:43.563Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/code-simplifier"
+      }
+    ],
+    "playwright@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\playwright\\7d7dbbd9bc87-be1b3418",
+        "version": "7d7dbbd9bc87-be1b3418",
+        "installedAt": "2026-11-16T16:23:14.085Z",
+        "lastUpdated": "2026-11-16T16:23:14.085Z",
+        "gitCommitSha": "7d7dbbd9bc87745d2345a36b54be642f6145fd15",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/playwright"
+      }
+    ],
+    "github@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\github\\c089d18a459b-0e62e4cb",
+        "version": "c089d18a459b-0e62e4cb",
+        "installedAt": "2026-11-16T16:23:21.165Z",
+        "lastUpdated": "2026-12-08T13:55:43.436Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#external_plugins/github"
+      }
+    ],
+    "claude-md-management@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\claude-md-management\\1.0.0-c089d18a459b",
+        "version": "1.0.0-c089d18a459b",
+        "installedAt": "2026-11-16T16:23:29.539Z",
+        "lastUpdated": "2026-12-08T13:55:45.921Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/claude-md-management"
+      }
+    ],
+    "security-guidance@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\security-guidance\\2.0.23-c089d18a459b",
+        "version": "2.0.23-c089d18a459b",
+        "installedAt": "2026-11-16T16:23:36.221Z",
+        "lastUpdated": "2026-12-08T13:55:45.463Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/security-guidance"
+      }
+    ],
+    "typescript-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\typescript-lsp\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-16T16:23:38.498Z",
+        "lastUpdated": "2026-11-16T16:23:38.498Z",
+        "gitCommitSha": "b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6"
+      }
+    ],
+    "claude-code-setup@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\claude-code-setup\\1.0.1-c089d18a459b",
+        "version": "1.0.1-c089d18a459b",
+        "installedAt": "2026-11-16T16:23:45.484Z",
+        "lastUpdated": "2026-12-08T13:55:45.383Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/claude-code-setup"
+      }
+    ],
+    "ralph-loop@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\ralph-loop\\1.0.1-c089d18a459b",
+        "version": "1.0.1-c089d18a459b",
+        "installedAt": "2026-11-16T16:23:50.987Z",
+        "lastUpdated": "2026-12-08T13:55:43.855Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/ralph-loop"
+      }
+    ],
+    "figma@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\figma\\2.2.211",
+        "version": "2.2.211",
+        "installedAt": "2026-11-16T16:23:57.513Z",
+        "lastUpdated": "2026-11-19T07:32:27.806Z",
+        "gitCommitSha": "43a06ff1738935ad5c3d9b0437b5373aaf45cdc3"
+      }
+    ],
+    "commit-commands@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\commit-commands\\1.0.1-c089d18a459b",
+        "version": "1.0.1-c089d18a459b",
+        "installedAt": "2026-11-16T16:24:03.167Z",
+        "lastUpdated": "2026-12-08T13:55:43.608Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/commit-commands"
+      }
+    ],
+    "chrome-devtools-mcp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\claude-plugins-official\\chrome-devtools-mcp\\1.11.0",
+        "version": "1.11.0",
+        "installedAt": "2026-11-16T16:24:15.921Z",
+        "lastUpdated": "2026-11-16T16:24:15.921Z",
+        "gitCommitSha": "a878bcad39584337e055778353246820deafa7c0"
+      }
+    ],
+    "pr-review-toolkit@anthropic-plugin-directory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\anthropic-plugin-directory\\pr-review-toolkit\\1.0.1-c089d18a459b",
+        "version": "1.0.1-c089d18a459b",
+        "installedAt": "2026-11-16T17:54:34.104Z",
+        "lastUpdated": "2026-12-08T13:55:43.933Z",
+        "gitCommitSha": "c089d18a459b7dbe7f9bef0b72051eff412c5f80",
+        "directoryRepositoryKey": "github.com/anthropics/claude-plugins-official#plugins/pr-review-toolkit"
+      }
+    ],
+    "ponytail@ponytail": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\ponytail\\ponytail\\5.3.3",
+        "version": "5.3.3",
+        "installedAt": "2026-11-23T20:21:47.372Z",
+        "lastUpdated": "2026-11-23T20:21:47.372Z",
+        "gitCommitSha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      }
+    ],
+    "nateherk-design@nateherk": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Administrator\\.claude\\plugins\\cache\\nateherk\\nateherk-design\\0.3.1",
+        "version": "0.3.1",
+        "installedAt": "2026-11-23T20:23:17.322Z",
+        "lastUpdated": "2026-11-23T20:23:17.322Z",
+        "gitCommitSha": "75d81f74e83692add18cd7a8a8e078b8a887a579"
+      }
+    ]
+  }
+}

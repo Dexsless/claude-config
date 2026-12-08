@@ -1,0 +1,4 @@
+source: https://github.com/ibelick/ui-skills
+path: skills/fixing-metadata
+commit: 65cc0edb4f64fe8bfe7e9c59466074de25bece76
+installed: manual copy of the skill folder (no plugin hooks, nothing executed at install)

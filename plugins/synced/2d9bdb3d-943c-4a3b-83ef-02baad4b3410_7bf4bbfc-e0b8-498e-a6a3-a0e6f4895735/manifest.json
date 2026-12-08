@@ -1,0 +1,195 @@
+{
+  "lastUpdated": 1796388879204,
+  "plugins": [
+    {
+      "pluginId": "plugin_011QvV84puD9mG2Nhj4sXTaG",
+      "name": "24c48e09-10eb-456c-afff-88fbe51eceff",
+      "description": "A design-system-agnostic UI/UX rule suite for software people depend on: every screen state gets a behave key (table.noResults, field.invalid, action.undo) with rules for accessibility, responsiveness and copy, grounded in Norman, Nielsen, Gestalt and UX writing, and free of deceptive patterns.",
+      "version": "0001",
+      "updatedAt": "2026-11-10T11:31:53.208518Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01JETPTMWTgidsotmEhVkQTG",
+      "name": "6ba53849-2ee0-4cf0-957e-31c122ea1dd1",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+      "version": "0003",
+      "updatedAt": "2026-11-12T19:07:44.964540Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01LLRP9KxcX41LyYr9VfKhGU",
+      "name": "2eba37c0-825c-4279-abca-7e1fe8efc381",
+      "description": "VectorLab UI/UX, microcopy, and visual taste skills: low-friction, high-taste interfaces for any frontend stack.",
+      "version": "0002",
+      "updatedAt": "2026-09-29T17:10:05.273241Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01UmaWvfbitjVEGXrMEzAoyc",
+      "name": "5d62d4be-37d5-4741-9f28-24b4b2ae34f1",
+      "description": "Core Hugging Face Hub operations through the hf CLI, including skill installation, repo management, jobs, datasets, models, Spaces, and discovery.",
+      "version": "0011",
+      "updatedAt": "2026-12-02T01:28:12.851857Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01Ag1RNqtmDaAHvHg3j71c6x",
+      "name": "64191f50-3277-408e-9eca-3ef47f62a254",
+      "description": "Ten UX and design skills that give coding agents deep knowledge of established design frameworks: research, critique, accessibility, journey mapping, design systems, strategy, interaction design, design ops, UX writing, and visual elevation.",
+      "version": "0002",
+      "updatedAt": "2026-10-02T01:13:46.129798Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01BJyUTWdE5wt92pvTVz4hdN",
+      "name": "afe29730-8d0c-470c-801a-a52a510c0510",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:07:36.889481Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01PssTdS9J9Ryku67vDEthP5",
+      "name": "8bc81ed2-6da5-4ace-a605-037ef9a43c4c",
+      "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:07:11.348656Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_0154NinFTXJGDNktRCWhP8nd",
+      "name": "a382e72d-390f-41fe-bb53-eeb7050ed284",
+      "description": "Analyze codebases and recommend tailored Claude Code automations such as hooks, skills, MCP servers, and subagents.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:07:11.346883Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_011GaGjVACUEgJoHUaTp3gWC",
+      "name": "59d0c87c-3069-45e4-9a6a-d5a577b71374",
+      "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+      "version": "0002",
+      "updatedAt": "2026-10-28T01:44:12.083520Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_016Yuj5SeCp9zzVHWwvmjgwZ",
+      "name": "1763cd53-20d6-4f29-8a54-258616605d71",
+      "description": "Streamline your git workflow with simple commands for committing, pushing, and creating pull requests",
+      "version": "0002",
+      "updatedAt": "2026-10-27T22:36:13.408945Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01KpT4HzVqei8C8FDLAnf37d",
+      "name": "29ab87a4-9f00-4cd8-b8f1-dbae61cffd7d",
+      "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:07:11.136307Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_011XJXyLY2skJXTKdTJcsNBn",
+      "name": "2ca4e30e-2482-4c94-8644-6c26adf27391",
+      "description": "Frontend design skill for UI/UX implementation",
+      "version": "0002",
+      "updatedAt": "2026-10-27T21:29:50.994653Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01XsvpEPhkDPee4oUnno651x",
+      "name": "882b4d6f-72d6-44ec-a340-16aae54c673d",
+      "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
+      "version": "0003",
+      "updatedAt": "2026-11-24T23:24:32.252843Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01HH6GC9q31Mg8xSLerkvHMU",
+      "name": "48e3588f-27ee-4b25-b847-871b82501868",
+      "description": "Continuous self-referential AI loops for interactive iterative development, implementing the Ralph Wiggum technique. Run Claude in a while-true loop with the same prompt until task completion.",
+      "version": "0003",
+      "updatedAt": "2026-10-28T00:00:55.259405Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01KQf4AbrFBKoc69Kd97rfMb",
+      "name": "4af84cf1-fa7f-46f0-afd6-5de390facaf2",
+      "description": "Create new skills, improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, or benchmark skill performance with variance analysis.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:07:09.564831Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_011xRqaX2xpKG67yUtzs71jb",
+      "name": "22bf1341-d051-4d92-9363-8d0dc8349035",
+      "description": "Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workflows.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:06:53.288902Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01UZByMPnV7hP67cma9DLbSR",
+      "name": "8cc1afaf-f7a8-48ad-be6f-c3d096b6329e",
+      "description": "Official GitHub MCP server for repository management. Create issues, manage pull requests, review code, search repositories, and interact with GitHub's full API directly from Claude Code.",
+      "version": "0001",
+      "updatedAt": "2026-09-24T20:06:53.071819Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01THX7MVvGgJZAA3yMiLdLcS",
+      "name": "d5615f22-570b-4276-a463-7263edeba13e",
+      "description": "Upstash Context7 MCP server for up-to-date documentation lookup. Connects to Context7's hosted remote MCP server (https://mcp.context7.com/mcp) — no local Node.js or npx required — to pull version-specific documentation and code examples directly from source repositories into your LLM context. Authenticate with Context7 when prompted.",
+      "version": "0002",
+      "updatedAt": "2026-09-30T21:03:49.754139Z",
+      "marketplaceName": "anthropic-plugin-directory",
+      "installationPreference": "available",
+      "marketplaceKind": "other_catalog"
+    },
+    {
+      "pluginId": "plugin_01VUWKAs3gYLNqeKbDtxv1Xs",
+      "name": "figma",
+      "description": "Figma design platform integration. Access design files, extract component information, read design tokens, and translate designs into code. Bridge the gap between design and development workflows.",
+      "version": "0059",
+      "updatedAt": "2026-11-18T19:14:19.013893Z",
+      "marketplaceName": "knowledge-work-plugins",
+      "installationPreference": "available",
+      "marketplaceKind": "anthropic_catalog"
+    }
+  ]
+}
